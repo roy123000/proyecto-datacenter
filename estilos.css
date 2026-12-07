@@ -1,0 +1,461 @@
+
+/* =====================================================
+   DATACENTER - ESTILOS GENERALES
+   Bootstrap 5.3.3 + CSS personalizado
+===================================================== */
+
+/* 1. FUENTE PERSONALIZADA */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #26364a;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+/* =====================================================
+   FONDO DE LA PÁGINA PRINCIPAL
+===================================================== */
+
+body.fondo-principal {
+    background-image: url("imagenes/fondo1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #172b46;
+    min-height: 100vh;
+}
+
+/* =====================================================
+   ACCESIBILIDAD
+===================================================== */
+
+.salto-contenido {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 1000;
+    padding: 12px 18px;
+    background: #ffffff;
+    color: #102c4b;
+    border: 2px solid #1686c9;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.salto-contenido:focus {
+    top: 10px;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 4px;
+}
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+.encabezado {
+    width: 100%;
+    min-height: 90px;
+    padding: 10px 4%;
+    background: rgba(10, 25, 48, 0.94);
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    animation: aparecerEncabezado 0.8s ease-out;
+}
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 190px;
+    max-height: 70px;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+/* ANIMACIÓN 1: MOVIMIENTO DEL LOGO */
+
+.logo img:hover {
+    transform: scale(1.08);
+}
+
+/* =====================================================
+   MENÚ BOOTSTRAP
+===================================================== */
+
+.navegacion {
+    justify-content: flex-end;
+}
+
+.navegacion .navbar-nav {
+    align-items: center;
+    gap: 10px;
+}
+
+.navegacion .nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 12px 17px !important;
+    border-radius: 6px;
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+    position: relative;
+}
+
+/* ANIMACIÓN 2: MOVIMIENTO Y CAMBIO DE COLOR DEL MENÚ */
+
+.navegacion .nav-link:hover,
+.navegacion .nav-link:focus-visible {
+    background: #1686c9;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.navegacion .nav-link.activo {
+    background: #1686c9;
+    color: #ffffff;
+}
+
+/* BOTÓN RESPONSIVO BOOTSTRAP */
+
+.boton-menu {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 6px;
+    padding: 8px 12px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.boton-menu:hover {
+    background-color: rgba(22, 134, 201, 0.3);
+    transform: scale(1.05);
+}
+
+/* =====================================================
+   CONTENEDOR PRINCIPAL
+   REQUISITO DEL EXAMEN: 95% Y 4000 PX
+===================================================== */
+
+.contenedor {
+    width: 95%;
+    height: 4000px;
+    margin: 20px auto;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 8px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* =====================================================
+   IFRAME
+===================================================== */
+
+.contenedor iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+}
+
+/* =====================================================
+   PÁGINAS INTERNAS
+===================================================== */
+
+.pagina {
+    min-height: auto;
+    padding: 45px 5%;
+    color: #26364a;
+    background: #ffffff;
+    animation: aparecerContenido 0.9s ease-out;
+}
+
+/* ANIMACIÓN 3: APARICIÓN PROGRESIVA DEL CONTENIDO */
+
+@keyframes aparecerContenido {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================================
+   TÍTULOS
+===================================================== */
+
+.pagina h1 {
+    color: #126da5;
+    font-size: 36px;
+    margin-bottom: 25px;
+    line-height: 1.3;
+    animation: aparecerTitulo 1s ease-out;
+}
+
+.pagina h2 {
+    color: #176fa7;
+    font-size: 26px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.pagina h3 {
+    color: #126da5;
+    font-size: 21px;
+}
+
+/* ANIMACIÓN 4: ENTRADA DE LOS TÍTULOS */
+
+@keyframes aparecerTitulo {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =====================================================
+   PÁRRAFOS
+===================================================== */
+
+.pagina p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* =====================================================
+   SECCIONES
+===================================================== */
+
+.seccion {
+    margin-bottom: 35px;
+}
+
+.seccion img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =====================================================
+   TARJETAS
+===================================================== */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    padding: 25px;
+    background: #f0f5f9;
+    border-radius: 10px;
+    border-bottom: 4px solid #1686c9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                background-color 0.35s ease;
+}
+
+/* ANIMACIÓN 5: ELEVACIÓN DE LAS TARJETAS */
+
+.tarjeta:hover {
+    transform: translateY(-10px);
+    background-color: #e5f3fc;
+    box-shadow: 0 12px 25px rgba(18, 109, 165, 0.18);
+}
+
+.tarjeta h3 {
+    color: #126da5;
+    font-size: 21px;
+}
+
+.tarjeta p {
+    font-size: 15px;
+}
+
+/* =====================================================
+   IMÁGENES DEL CONTENIDO
+===================================================== */
+
+.imagen-contenido {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.imagen-contenido:hover {
+    transform: scale(1.025);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* =====================================================
+   ANIMACIÓN DEL ENCABEZADO
+===================================================== */
+
+@keyframes aparecerEncabezado {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================================
+   TABLETAS
+===================================================== */
+
+@media (max-width: 991.98px) {
+
+    .encabezado {
+        min-height: 75px;
+        padding: 10px 4%;
+    }
+
+    .logo img {
+        width: 160px;
+    }
+
+    .navegacion .navbar-nav {
+        align-items: stretch;
+        gap: 4px;
+        padding-top: 15px;
+    }
+
+    .navegacion .nav-link {
+        text-align: center;
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================================================
+   CELULARES
+===================================================== */
+
+@media (max-width: 575.98px) {
+
+    body.fondo-principal {
+        background-attachment: scroll;
+    }
+
+    .encabezado {
+        min-height: 70px;
+        padding: 8px 4%;
+    }
+
+    .logo img {
+        width: 140px;
+        max-height: 55px;
+    }
+
+    .contenedor {
+        width: 95%;
+        height: 4000px;
+        margin: 10px auto;
+    }
+
+    .pagina {
+        padding: 30px 6%;
+    }
+
+    .pagina h1 {
+        font-size: 27px;
+    }
+
+    .pagina h2 {
+        font-size: 22px;
+    }
+
+    .pagina h3 {
+        font-size: 19px;
+    }
+
+    .pagina p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .tarjeta {
+        padding: 20px;
+    }
+}
+
+/* =====================================================
+   PREFERENCIA DE MOVIMIENTO REDUCIDO
+   ACCESIBILIDAD
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
